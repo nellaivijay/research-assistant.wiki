@@ -96,6 +96,24 @@ This project is created for **educational purposes only** to demonstrate:
 - **📚 Documentation Site**: [https://nellaivijay.github.io/research-assistant](https://nellaivijay.github.io/research-assistant)
 - **📖 GitHub Wiki**: [https://github.com/nellaivijay/research-assistant/wiki](https://github.com/nellaivijay/research-assistant/wiki)
 
+## 🔗 Platform Integration
+
+This project uses a multi-platform deployment strategy:
+
+| Platform | Role | Connection |
+|----------|------|------------|
+| **GitHub Repository** | Source code & development | Main repository with CI/CD pipeline |
+| **Hugging Face Space** | Live application deployment | Auto-deployed from GitHub via CI/CD |
+| **GitHub Pages** | Documentation website | Deployed from GitHub via separate workflow |
+| **GitHub Wiki** | Comprehensive documentation | Managed as separate git repository |
+
+### Deployment Architecture
+
+The Hugging Face Space is directly linked to the GitHub repository through:
+- **Hugging Face Space metadata**: `repo` field in README.md
+- **GitHub Actions CI/CD**: Automatic deployment on successful tests
+- **Git-based deployment**: Push code to GitHub, auto-deploy to Hugging Face
+
 ## 🆕 Recent Updates
 
 ### Documentation Enhancements
