@@ -2,6 +2,8 @@
 
 Welcome to the comprehensive documentation hub for the Enhanced Research Assistant - an AI-powered research companion designed for modern academics and researchers.
 
+**🚀 Live Application:** [https://huggingface.co/spaces/nellaivijay/research-assistant](https://huggingface.co/spaces/nellaivijay/research-assistant)
+
 ## 🎯 Project Overview
 
 The Enhanced Research Assistant is a sophisticated AI-powered tool that helps researchers discover, analyze, and manage academic papers more efficiently. With support for 15+ AI models, multi-source paper recommendations, and advanced workflow management, it's designed to streamline the research process.
