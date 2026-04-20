@@ -19,6 +19,21 @@ The Enhanced Research Assistant is a sophisticated AI-powered tool that helps re
 - **💡 Smart Recommendations**: Personalized paper suggestions based on preferences
 - **🔧 Cost Optimization**: Automatic model selection for cost-effective analysis
 
+## 🏷️ Repository Topics
+
+**Primary Topics:**
+- research-assistant, paper-recommendation, ai-models, machine-learning
+- natural-language-processing, academic-research, literature-review
+- citation-analysis, gradio, python, hugging-face
+
+**Technology Topics:**
+- openai, anthropic, google-gemini, llm, generative-ai
+- ci-cd, github-actions, web-application, api-integration
+
+**Use Case Topics:**
+- education, research-tools, productivity, knowledge-management
+- document-analysis, workflow-automation
+
 ## 🎓 Educational Purpose
 
 This project is created for **educational purposes only** to demonstrate:
